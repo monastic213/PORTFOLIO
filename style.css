@@ -1,0 +1,606 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    scroll-behavior: smooth;
+
+}
+
+a{
+    color: #FF9900;
+    text-decoration: none;
+}
+
+body{
+    font-size: 100%;
+    background-color:#111;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+li{
+    list-style: none;
+    
+}
+
+
+.navbar{
+    z-index: 20;
+    background-color: #111;
+    position:sticky;
+    top: 0;
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    padding: 1%;
+    box-shadow: 0 14px 28px rgba(255, 0, 0, 0.55), 0 2px 10px rgba(255, 0, 0, 0.22);
+    
+}
+
+
+nav ul{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    gap: 80px;
+}
+
+
+nav a{
+    position: relative;
+    display: inline-block;
+    color: #FF9900;
+    text-decoration: none;
+    font-size: large;
+    font-family: 'Montserrat'
+}
+
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: #ff0000;
+    transition: all 0.3s ease;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+
+.main{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: row;
+    padding: 100px;
+    align-items: center;
+}
+
+.main img{
+    width: 20%;
+}
+
+
+.main .text h1{
+  font-size: 100px;
+  color:#ff0000;
+}
+
+.text button{
+    background-color: #111;
+    color:#ff0000;
+    font-size: 20px;
+    margin-top: 40px;
+    padding: 10px;
+    border: 2px solid #ff0000;
+    border-radius: 10px;
+    transition: all ease .3s;
+    box-shadow: 0 1px 3px rgba(255, 0, 0, 0.12), 0 1px 2px rgba(255, 0, 0, 0.24);
+}
+
+.text button:hover{
+    background-color: #ff0000;
+    padding: 10px;
+    border: 2px solid #ff0000;
+    border-radius: 10px;
+    color: #f8f8f8;
+    box-shadow: 0 10px 10px rgba(255, 0, 0, 0.28), 0 5px 5px rgba(255, 0, 0, 0.24);
+    transform: translate(0, -5px);
+}
+
+.typewriter-text {
+  color: #FF9900;
+  font-family: monospace; /* Typewriter-like font */
+  font-size: 2rem;
+  white-space: nowrap; /* Prevents text from wrapping */
+  overflow: hidden; /* Hides text beyond the current width */
+  border-right: 3px solid #ff0000; /* Creates the blinking cursor */
+  width: 0; /* Initial width for typing animation */
+
+  /* Typing animation */
+  animation: typing 4s steps(80) forwards,
+             blink-cursor 0.2s step-end infinite alternate;
+}
+
+/* Keyframes for typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; } /* Adjust to a specific width if not 100% of container */
+}
+
+/* Keyframes for blinking cursor animation */
+@keyframes blink-cursor {
+  from, to { border-right-color: transparent; }
+  50% { border-right-color: #ff0000; } /* Cursor color */
+}
+
+
+.about{
+    margin: auto;
+    width: 80vw;
+    height: 100vh;
+    background-color: #111;
+    border-radius: 5px;
+    padding: 50px;
+    color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: center;
+    box-shadow: 0 14px 28px rgba(255, 0, 0, 0.25), 0 10px 10px rgba(255, 0, 0, 0.22);
+
+}
+
+.about .header{
+    font-size: 70px;
+     font-style: italic;
+     margin-bottom: 20px;
+    color: #FF9900;
+
+}
+
+.s1{
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+
+
+
+.about .text h1{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about .text p{
+    color: #f8f8f8;
+    font-size: 20px;
+}
+
+.s1 img{
+    width: 30%;
+}
+
+.black{
+    margin-top: 100px;
+    background-color: #111;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #FF9900;
+    padding: 100px 0;
+}
+
+.black .header{
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.black .header h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.black .header p{
+    font-size:15px ;
+}
+
+.skills{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.skill{
+    text-transform: uppercase;
+    width: 350px;
+   
+    padding: 20px;
+    color: #fff;
+    box-shadow: 0 14px 28px rgba(255, 0, 0, 0.25), 0 10px 10px rgba(255, 0, 0, 0.22);
+    border: 2px solid #FF9900;
+    border-radius: 5px;
+    transition: all .2s ease;
+}
+
+.skill:hover{
+    color: #f8f8f8;
+    background-color: #ff0000;
+}
+
+.skill:hover .bar{
+    background: #dddddd;
+}
+
+.skill:hover span{
+    background: linear-gradient(135deg, rgb(255, 123, 0)0%, rgb(255, 238, 0)100%);
+}
+
+
+
+.skill h1{
+    text-align: center;
+    font-size: 15px;
+}
+
+.skill h3{
+    font-size: 10px;
+    margin: 5px;
+}
+
+.skill li{
+    margin: 20px 0;
+    padding: 10px;
+}
+
+.skill .bar{
+    background: #353b48;
+    display: block;
+    height: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+
+
+
+.bar:hover{
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.24);
+}
+
+.bar span{
+    height: 20px;
+    float: left;
+    background: linear-gradient(135deg, rgb(77, 77, 77)0%, rgb(255, 255, 255)100%);
+}
+
+.bar-fill{
+    transition: width 1.5s ease;
+    width: 0%;
+}
+
+
+.black:hover .html{
+    width: 90%;
+}
+.black:hover .css{
+    width: 60%;
+}
+.black:hover .js{
+    width: 10%;
+}
+.black:hover .php{
+    width: 30%;
+}
+.black:hover .py{
+    width: 30%;
+}
+.black:hover .c{
+    width: 90%;
+}
+.black:hover .java{
+    width: 50%;
+}
+
+.s-skills {
+    width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+    white-space: nowrap; /* keep inline-block items in one line */
+  }
+  
+  .marquee-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 20s linear infinite;
+  }
+  
+  .s-skill {
+    display: inline-block;
+    margin-right: 0px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    padding: 20px 40px;
+    white-space: nowrap;
+    transition: all .3s ease;
+  }
+
+  .s-skill:hover{
+    color: #000;
+    background-color: #fff;
+    border:2px solid #111;
+  }
+  
+  /* Remove margin on last item in duplicated content */
+  .marquee-content .s-skill:last-child {
+    margin-right: 0;
+  }
+  
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+  
+
+
+
+
+
+
+
+
+ .projects {
+  width: 100vw;
+  margin: 0 auto;
+  text-align: center;
+  padding: 50px 0;
+  overflow-x: hidden; /* prevents any unwanted horizontal scroll */
+  background-color:#111;
+}
+
+.projects h2 {
+  font-size: 3em;
+  margin-top: 50px;
+  color: #FF9900;
+
+}
+
+.slider {
+  position: relative;
+  width: 100vw;
+  background-color: #111;
+  margin: 0 auto;
+  overflow: hidden; /* make sure slides don’t overflow */
+  padding: 0 100px; /* space between edges and buttons */
+  
+  box-sizing: border-box; /* ensures padding doesn't stretch width */
+}
+
+.slider-container {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  
+}
+
+.slide {
+  flex: 0 0 100%; /* ensures each slide takes full slider width */
+  display: flex;
+  flex-direction: row;
+  text-align: left;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  box-sizing: border-box;
+  padding: 0 50px;
+
+}
+
+.slide img {
+  width: 60%;  /* kept exactly as you had */
+  height: 40%;
+  border-radius: 10px;
+  object-fit: cover; /* keeps image proportional and neat */
+}
+
+.slide h3 {
+  margin-top: 10px;
+  font-size: 1.5em;
+  color: #f8f8f8;
+}
+
+.slide p {
+  margin-top: 10px;
+  color: #555;
+  font-size: 1.1em;
+}
+
+.projects button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #111;
+  color: rgb(255, 0, 0);
+  border: 3px solid #ff0000;
+  padding: 10px;
+  font-size: 2em;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.projects button:hover {
+  background-color: #ff0000;
+  color: #fff;
+  border-color: #ff0000;
+}
+
+.prev {
+  left: 30px;
+}
+
+.next {
+  right: 30px;
+}
+
+.contact {
+  width: 100vw;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  color: #FF9900;
+}
+
+.contact p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  color: #ff0000;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.contact input,
+.contact textarea {
+  color: #dddddd;
+  width: 100%;
+  max-width: 600px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #FF9900;
+  font-size: 1em;
+  box-sizing: border-box;
+  background-color: #111;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  outline: none;
+  border-color: #ff0000;
+}
+
+.contact button {
+  background-color: #111;
+  color: #ff0000;
+  border: 3px solid #ff0000;
+  padding: 12px 25px;
+  font-size: 1.2em;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.contact button:hover {
+  background-color: #ff0000;
+  color: #fff;
+}
+
+
+
+
+@media(min-width: 1440px){
+    .main img{
+    width: 15%;
+}
+    .text button{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    transition: all ease .3s;
+}
+
+.about{
+    margin: auto;
+    width: 70vw;
+    height: 100vh;
+    background-color: #111;
+    border-radius: 20px;
+    padding: 50px;
+    color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: center;
+    
+
+}
+
+.about .header{
+    font-size: 70px;
+     font-style: italic;
+}
+
+.s1{
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+
+.text{
+    
+    gap: 50px;
+}
+
+.text h1{
+    font-size: 50px;
+}
+
+.text p{
+    font-size: 20px;
+}
+
+.s1 img{
+    width: 30%;
+}
+
+
+
+
+}
